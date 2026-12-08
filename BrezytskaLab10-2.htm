@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Адаптивна розмітка Flexbox</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    gap: 3px;
+    padding: 1.5px;
+}
+
+.main, .left, .middle, .pair, .lower {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+}
+
+.block {
+    border: 1px solid white;
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+}
+
+.b1 { background: #5B9BD5; }
+.b2 { background: #6E7D82; }
+.b3 { background: #5BD1D1; }
+.b4 { background: #E16B6B; }
+.b5 { background: #FFC000; }
+.b6 { background: #31A475; }
+.b7 { background: #C55A11; }
+
+/* Екрани менше 500 px */
+@media (max-width: 499px) {
+    .main, .left, .middle, .pair, .lower {
+        display: contents;
+    }
+}
+
+/* Екрани від 500 px */
+@media (min-width: 500px) {
+    .main, .left, .middle {
+        display: contents;
+    }
+
+    .pair, .lower {
+        flex-direction: row;
+    }
+}
+
+/* Екрани від 750 px */
+@media (min-width: 750px) {
+    .main {
+        display: flex;
+        flex-direction: row-reverse;
+        flex: 4;
+    }
+
+    .b2 {
+        flex: 1;
+    }
+
+    .left {
+        display: flex;
+        flex-direction: column;
+        flex: 3;
+    }
+
+    .middle {
+        display: contents;
+    }
+
+    .lower {
+        display: contents;
+    }
+
+    .pair {
+        flex-direction: row;
+    }
+
+    .b7 {
+        flex: 1;
+    }
+}
+
+/* Екрани від 950 px */
+@media (min-width: 950px) {
+    .b2 {
+        flex: 1;
+    }
+
+    .left {
+        flex: 4;
+    }
+
+    .b1 {
+        flex: 3;
+    }
+
+    .middle {
+        display: flex;
+        flex-direction: row;
+        flex: 5;
+    }
+
+    .lower {
+        display: flex;
+        flex-direction: column;
+        flex: 3;
+    }
+
+    .pair {
+        flex: 22;
+    }
+
+    .b6 {
+        flex: 28;
+    }
+
+    .b5 {
+        flex: 2;
+    }
+}
+
+/* Екрани від 1200 px */
+@media (min-width: 1200px) {
+    .main {
+        flex: 79;
+    }
+
+    .b7 {
+        flex: 21;
+    }
+
+    .b1 {
+        flex: 31;
+    }
+
+    .middle {
+        flex: 48;
+    }
+
+    .pair {
+        flex: 22;
+    }
+
+    .b6 {
+        flex: 26;
+    }
+}
+@media (max-width: 949px) {
+    .lower {
+        display: contents;
+    }
+
+    .b5 {
+        order: 1;
+    }
+
+    .b6 {
+        order: 2;
+    }
+
+    .b7 {
+        order: 3;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 749px) {
+    .wrapper {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .b1, .b2, .pair, .b7 {
+        flex: 0 0 100%;
+        height: calc((100vh - 15px) / 5);
+    }
+
+    .b5, .b6 {
+        flex: 0 0 calc(50% - 1.5px);
+        height: calc((100vh - 15px) / 5);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="main">
+
+        <div class="block b2"></div>
+
+        <div class="left">
+
+            <div class="block b1"></div>
+
+            <div class="middle">
+
+                <div class="lower">
+
+                    <div class="pair">
+                        <div class="block b3"></div>
+                        <div class="block b4"></div>
+                    </div>
+
+                    <div class="block b6"></div>
+
+                </div>
+
+                <div class="block b5"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="block b7"></div>
+
+</div>
+
+</body>
+</html>
+
+
