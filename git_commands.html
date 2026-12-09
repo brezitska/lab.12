@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Команди Git</title>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        background: #409de0;
+        padding: 12px 20px;
+        border-bottom: 2px solid red;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h2 {
+        margin: 0;
+    }
+
+    header p {
+        margin: 0;
+        color: white;
+    }
+
+    nav a {
+        color: black;
+        text-decoration: none;
+        margin-left: 20px;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        width: 90%;
+        margin: 15px auto;
+        flex: 1;
+    }
+
+    h3 {
+        margin: 10px 0;
+    }
+
+    .blue {
+        color: #5299b5;
+    }
+
+    .green {
+        color: #80b52b;
+    }
+
+    .darkgreen {
+        color: #659b29;
+    }
+
+    .orange {
+        color: #ff5722;
+    }
+
+    p {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    code {
+        font-weight: bold;
+        font-size: 13px;
+    }
+
+    footer {
+        background: #243238;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 12px;
+    }
+
+    @media (max-width: 800px) {
+        main {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 500px) {
+        main {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h2>Мій особистий блог</h2>
+        <p>Валентина Брезицька</p>
+    </div>
+    <nav>
+        <a href="#">Вхід</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h3 class="blue">Create a Repository</h3>
+
+        <p>From scratch – Create a new local repository</p>
+        <code>$ git init [project name]</code>
+
+        <p>Download from an existing repository</p>
+        <code>$ git clone my_url</code>
+    </section>
+
+    <section>
+    </section>
+
+    <section>
+    </section>
+
+    <section>
+    </section>
+
+</main>
+
+<footer>
+    © Всі права захищені.<br>
+    Розробник: студентка групи 303-ТН Брезицька Валентина
+</footer>
+
+</body>
+</html>
